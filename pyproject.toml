@@ -1,0 +1,20 @@
+[project]
+name = "ai-travel-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "langchain>=1.5.2",
+    "langchain-community>=0.4.2",
+    "langchain-groq>=1.2.1",
+    "langchain-openai>=1.8.5",
+    "langchain-tavily>=0.2.18",
+    "langgraph>=1.2.24",
+    "langgraph-checkpoint-postgres>=3.2.1",
+    "psycopg[binary,pool]>=3.3.9",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+    "streamlit>=1.67.0",
+    "tavily-python>=0.8.5",
+]
